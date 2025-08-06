@@ -134,11 +134,11 @@
                     It will output a table like this:
                     <!-- <img /> IMAGE OF TABLE -->
                 </p>
-                <code class="code-section pre-whitespace">+----+-----------+--------------+-------------------------+-----+---------+--------+-----+---------+
-| id | namespace | command      | location                | pid | status  | memory | cpu | runtime |
-+----+-----------+--------------+-------------------------+-----+---------+--------+-----+---------+
-| 1  | N/A       | ping 8.8.8.8 | F:\Dev\Apps\multask     | N/A | Stopped | N/A    | N/A | N/A     |
-+----+-----------+--------------+-------------------------+-----+---------+--------+-----+---------+</code>
+                <code class="code-section pre-whitespace">+----+-----------+--------------+--------------------+-----+---------+--------+-----+---------+------------+
+| id | namespace | command      | location           | pid | status  | memory | cpu | runtime | monitoring |
++----+-----------+--------------+--------------------+-----+---------+--------+-----+---------+------------+
+| 1  | N/A       | ping 8.8.8.8 | /user/test/multask | N/A | Stopped | N/A    | N/A | N/A     | shallow    |
++----+-----------+--------------+--------------------+-----+---------+--------+-----+---------+------------+</code>
                 
                 <ul>
                     <li>
@@ -167,6 +167,9 @@
                     </li>
                     <li>
                         <code>runtime</code> - how long this command has been running for.
+                    </li>
+                    <li>
+                        <code>monitoring</code> - how thorough the task is looking for potential child processes, 'shallow' is the default, 'deep' is for thorough searching.
                     </li>
                 </ul>
 
