@@ -6,7 +6,7 @@
   <h1 align="center">Multask</h1>
 
   <p align="center">
-    A process manager for Linux, Mac, Windows & FreeBSD written in rust to simplify your developer environment.
+    A process manager for Linux, Mac, Windows & FreeBSD to simplify your developer environment.
   </p>
   <p align="center">
     Designed to organise projects which need processes running at the same time with flexible resource limits for scaling.
@@ -14,7 +14,7 @@
 </div>
 
 ## About
-This is the documentation for how to use [Multask](https://github.com/AFreeChameleon/mult).
+This is the documentation for how to use [Multask](https://github.com/AFreeChameleon/multask).
 
 Visit the page [here](https://afreechameleon.github.io/multask-docs/).
 
